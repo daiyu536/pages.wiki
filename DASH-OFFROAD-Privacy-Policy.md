@@ -1,6 +1,6 @@
 Privacy Policy
 
-This privacy policy applies to the DASH OFFROAD (hereby referred to as "Application") for mobile devices that was created by Super Start Batteries (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS". ﻿
+This privacy policy applies to the DASH OFFROAD (hereby referred to as "Application") for mobile devices that was created by DASH OFFROAD (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS". ﻿
 Information Collection and Use The Application collects information when you download and use it. This information may include information such as ﻿ Your device's Internet Protocol address (e.g. IP address) The pages of the Application that you visit, the time and date of your visit, the time spent on those pages The time spent on the Application The operating system you use on your mobile device ﻿ The Application does not gather precise information about the location of your mobile device. ﻿ ﻿ The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions. ﻿ ﻿
 
 ﻿ Third Party Access
